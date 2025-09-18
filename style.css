@@ -1,0 +1,203 @@
+/* Importiert die Schriftarten 'Roboto' und 'Montserrat' von Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;600&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #f8f5ee;
+    color: #4a4a4a;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    color: #8b4513;
+    border-bottom: 2px solid #a0522d;
+    padding-bottom: 10px;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    font-weight: 700;
+}
+
+h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: #a0522d;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    padding-left: 15px;
+    border-left: 6px solid #d2b48c;
+    font-size: 1.8em;
+}
+
+.leistungen-bereich {
+    background-color: #fcfafa;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+li {
+    background-color: #ffffff;
+    margin-bottom: 15px;
+    padding: 20px 25px;
+    border-left: 8px solid #c09a6b;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    border-radius: 8px;
+    font-size: 1.15em;
+    font-weight: 700;
+    color: #5d4037;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+li:hover {
+    transform: translateY(-5px) scale(1.01);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+    cursor: pointer;
+}
+
+p, address {
+    background-color: #fdfaf5;
+    padding: 18px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+    margin-top: 25px;
+    font-size: 1.05em;
+}
+
+/* Style für den WhatsApp-Button */
+a {
+    display: inline-block;
+    background-color: #6c8a4c;
+    color: #ffffff;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    margin-top: 40px;
+    font-weight: 700;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+a:hover {
+    background-color: #55713c;
+    transform: translateY(-2px);
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    display: block;
+    margin: 0 auto 50px auto;
+    border-radius: 10px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.22);
+}
+
+footer {
+    margin-top: auto;
+    background-color: #e0d8cc;
+    color: #6a6a6a;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9em;
+    border-top: 1px solid #d4c8b8;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Spezifische Styles für Links im Footer */
+footer a {
+    display: inline; /* Links sollen nebeneinander stehen */
+    background: none; /* Keine Hintergrundfarbe */
+    color: #8b4513; /* Braune Textfarbe */
+    padding: 0 5px; /* Abstand zwischen den Links */
+    margin: 0;
+    font-weight: 400; /* Normales Gewicht */
+    font-size: 1em;
+    text-decoration: underline; /* Unterstreichung, um sie als Links zu kennzeichnen */
+    box-shadow: none; /* Kein Schatten */
+}
+
+footer a:hover {
+    color: #a0522d; /* Hellerer Braunton beim Hover */
+    text-decoration: none; /* Unterstreichung entfernen beim Hover */
+    transform: none; /* Keine Transformation beim Hover */
+}
+
+/* Style für den Inhaltsblock auf den neuen Seiten (Impressum/Datenschutz) */
+.content-block {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    margin: 40px auto; /* Zentriert den Block und gibt Abstand */
+    max-width: 800px; /* Begrenzt die Breite */
+}
+
+.content-block h2 {
+    margin-top: 20px;
+    text-align: left; /* Überschriften im Content-Block linksbündig */
+    border-left: none; /* Keine Linie */
+    padding-left: 0;
+    font-size: 1.5em; /* Etwas kleinere Überschrift für den Inhalt */
+    color: #5d4037; /* Dunklerer Braunton */
+}
+
+.content-block h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.2em;
+    color: #8b4513;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* -----------------------------------------
+   RESPONSIVES DESIGN: Regeln für kleinere Bildschirme
+   -----------------------------------------
+*/
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.8em;
+        margin-bottom: 25px;
+    }
+
+    h2 {
+        font-size: 1.5em;
+        margin-top: 30px;
+        padding-left: 10px;
+    }
+
+    .leistungen-bereich {
+        padding: 20px 15px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    li {
+        padding: 15px;
+        font-size: 1.05em;
+        margin-bottom: 12px;
+        border-left: 6px solid #c09a6b;
+    }
+
+    p, address {
+        padding: 15px;
+        margin-top: 20px;
